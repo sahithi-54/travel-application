@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: travel-api
+  profiles:
+    active: test
+  properties:
+    hibernate:
+      format_sql: true
