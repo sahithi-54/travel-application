@@ -99,7 +99,6 @@ src/main/resources
 ├── application.yml
 ├── application-dev.yml
 ├── application-test.yml
-└── application-prod.yml
 
 Tech Stack
 Component	Technology
